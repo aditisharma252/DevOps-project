@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Environment Day Survey</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>World Environment Day Survey</h1>
+
+  <div class="status" id="status"></div>
+
+  <form id="survey-form">
+    <div class="grid">
+      <label>
+        Name *
+        <input type="text" id="name" required />
+      </label>
+      <label>
+        Age
+        <input type="number" id="age" min="0" />
+      </label>
+    </div>
+
+    <label>
+      Which plant did you plant on World Environment Day? *
+      <select id="plant" required>
+        <option value="">-- select --</option>
+        <option>Neem</option>
+        <option>Peepal</option>
+        <option>Banana</option>
+        <option>Mango</option>
+        <option>Rose</option>
+        <option>Other</option>
+      </select>
+    </label>
+
+    <label>
+      Address
+      <textarea id="address" rows="2" placeholder="Your address or location"></textarea>
+    </label>
+
+    <div class="row">
+      <button type="submit" id="submit-btn">Submit Response</button>
+      <button type="button" id="reset-btn" class="secondary">Reset</button>
+    </div>
+  </form>
+
+  <section class="responses">
+    <h2>All Survey Responses</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>Name</th><th>Age</th><th>Plant</th><th>Address</th><th>Planted Date</th><th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="responses-body">
+        <!-- filled by JS -->
+      </tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

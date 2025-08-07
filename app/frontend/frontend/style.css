@@ -1,0 +1,82 @@
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui,-apple-system,BlinkMacSystemFont,sans-serif;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  background: #eef6f1;
+  color: #1f2d3a;
+}
+h1, h2 { text-align: center; }
+form {
+  background: #fff;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px -5px rgba(0,0,0,0.08);
+  margin-bottom: 1.75rem;
+  display: grid;
+  gap: 1rem;
+}
+label {
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+input, select, textarea {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #cfdce7;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: #38bdf8; }
+button {
+  padding: 0.75rem 1.1rem;
+  border: none;
+  background: #10b981;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+button.secondary {
+  background: #94a3b8;
+}
+button:hover { filter: brightness(1.05); }
+.row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.grid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.status {
+  min-height: 1.2em;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.responses table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px -4px rgba(0,0,0,0.05);
+}
+th, td {
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #e8eef3;
+  font-size: 0.85rem;
+}
+th { background: #f0f7f2; }
+.actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.delete { color: #e11d48; }
